@@ -1,0 +1,22 @@
+===== SAMPLE RUN (python3 src/discount.py) =====
+Subtotal: 499.99
+Total (No Discount): 499.99
+Total (10% Off): 449.99
+Total (PHP 50 Off): 449.99
+
+===== UNIT TEST RESULTS (python3 -m unittest discover -s tests -v) =====
+test_flat_discount_never_goes_below_zero (test_discount.TestDiscountStrategies.test_flat_discount_never_goes_below_zero) ... ok
+test_flat_discount_subtracts_fixed_amount (test_discount.TestDiscountStrategies.test_flat_discount_subtracts_fixed_amount) ... ok
+test_no_discount_returns_full_price (test_discount.TestDiscountStrategies.test_no_discount_returns_full_price) ... ok
+test_percentage_discount_applies_correct_percent (test_discount.TestDiscountStrategies.test_percentage_discount_applies_correct_percent) ... ok
+test_percentage_discount_rejects_invalid_percent (test_discount.TestDiscountStrategies.test_percentage_discount_rejects_invalid_percent) ... ok
+test_default_strategy_is_no_discount (test_discount.TestShoppingCart.test_default_strategy_is_no_discount) ... ok
+test_negative_item_price_is_rejected (test_discount.TestShoppingCart.test_negative_item_price_is_rejected) ... ok
+test_subtotal_sums_all_items (test_discount.TestShoppingCart.test_subtotal_sums_all_items) ... ok
+test_switching_to_flat_strategy_at_runtime (test_discount.TestShoppingCart.test_switching_to_flat_strategy_at_runtime) ... ok
+test_switching_to_percentage_strategy_at_runtime (test_discount.TestShoppingCart.test_switching_to_percentage_strategy_at_runtime) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.000s
+
+OK
