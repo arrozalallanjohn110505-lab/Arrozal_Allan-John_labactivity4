@@ -36,24 +36,6 @@ labactivity4/
 └── README.md
 ```
 
-## How to Run
-
-1. (Optional) Create and activate a virtual environment:
-   ```bash
-   python3 -m venv venv
-   source venv/bin/activate      # on Ubuntu/WSL
-   ```
-
-2. Run the demo script (sample run of the pattern):
-   ```bash
-   python3 src/discount.py
-   ```
-
-3. Run the unit tests:
-   ```bash
-   python3 -m unittest discover -s tests -v
-   ```
-
 No external dependencies are required — only the Python standard library
 (`abc`, `unittest`).
 
